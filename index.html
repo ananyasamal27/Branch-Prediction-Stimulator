@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Branch Prediction Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Branch Prediction Simulator</h1>
+
+    <textarea id="sequence" placeholder="Enter branch outcomes (e.g. T N T T N T)"></textarea>
+
+    <div class="controls">
+      <button onclick="simulate('static')">Static Predictor</button>
+      <button onclick="simulate('1bit')">1-bit Predictor</button>
+      <button onclick="simulate('2bit')">2-bit Predictor</button>
+    </div>
+
+    <div id="traceDisplay"></div>
+    <div id="predictorState"></div>
+    <div id="accuracy"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

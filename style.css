@@ -1,0 +1,79 @@
+body {
+  background: linear-gradient(120deg, #222 40%, #6626ff 100%);
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  max-width: 520px;
+  width: 90%;
+  background: rgba(30, 22, 66, 0.93);
+  border-radius: 18px;
+  box-shadow: 0 0 24px #6626ff;
+  padding: 36px 24px;
+}
+
+h1 {
+  text-align: center;
+  color: #ffa7ee;
+  margin-bottom: 24px;
+  font-weight: 700;
+  text-shadow: 0 0 16px #ffa7ee;
+}
+
+textarea {
+  width: 100%;
+  height: 100px;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 1.1em;
+  color: #fff;
+  background: rgba(50, 18, 80, 0.7);
+  resize: none;
+  outline: none;
+}
+
+textarea::placeholder {
+  color: #bda6f7;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+button {
+  background: linear-gradient(90deg, #6626ff, #ffa7ee);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 1em;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #6226ff40;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #ffa7ee, #6626ff);
+  transform: scale(1.05);
+}
+
+#traceDisplay, #predictorState, #accuracy {
+  background: rgba(50, 18, 80, 0.7);
+  border-radius: 7px;
+  margin: 14px 0;
+  padding: 16px;
+  font-size: 1.08em;
+  letter-spacing: 0.06em;
+  line-height: 1.5em;
+  box-shadow: inset 0 0 10px #6626ff55;
+}
